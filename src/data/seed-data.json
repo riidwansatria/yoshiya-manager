@@ -1,0 +1,1857 @@
+[
+  {
+    "id": "2026011501",
+    "timestamp": "2026-01-15T09:00:00+09:00",
+    "isConfirmed": true,
+    "status": "予約",
+    "date": "2026-01-20",
+    "time": "12:00",
+    "room": "大広間",
+    "groupName": "田中様ご一行",
+    "companyName": "JTB京都支店",
+    "guestCount": 25,
+    "tourGuideCount": 2,
+    "contactName": "山田太郎",
+    "phone": "075-123-4567",
+    "email": "yamada@jtb-kyoto.jp",
+    "postalCode": "600-8001",
+    "address": "京都市下京区四条通烏丸西入",
+    "menus": [
+      {
+        "name": "京会席 雅コース",
+        "quantity": 20,
+        "note": "アレルギー:甲殻類2名"
+      },
+      {
+        "name": "京会席 葵コース",
+        "quantity": 5,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      }
+    ],
+    "unitPrice": 8800,
+    "budget": 220000,
+    "requests": "窓側希望。12:30までに全員揃う予定。"
+  },
+  {
+    "id": "2026011502",
+    "timestamp": "2026-01-15T10:30:00+09:00",
+    "isConfirmed": false,
+    "status": "新規お問い合わせ",
+    "date": "2026-01-22",
+    "time": "18:00",
+    "room": "個室A",
+    "groupName": "佐藤家 還暦祝い",
+    "companyName": "",
+    "guestCount": 12,
+    "tourGuideCount": 0,
+    "contactName": "佐藤花子",
+    "phone": "090-1234-5678",
+    "email": "sato.hanako@gmail.com",
+    "postalCode": "606-8102",
+    "address": "京都市左京区高野竹屋町",
+    "menus": [
+      {
+        "name": "京会席 雅コース",
+        "quantity": 12,
+        "note": "還暦祝い用の飾り付け希望"
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      }
+    ],
+    "unitPrice": 11000,
+    "budget": 132000,
+    "requests": "主役の方にサプライズでケーキを出したい。"
+  },
+  {
+    "id": "2026011403",
+    "timestamp": "2026-01-14T14:00:00+09:00",
+    "isConfirmed": true,
+    "status": "予約",
+    "date": "2026-01-18",
+    "time": "11:30",
+    "room": "大広間",
+    "groupName": "関西観光団体",
+    "companyName": "近畿日本ツーリスト",
+    "guestCount": 40,
+    "tourGuideCount": 3,
+    "contactName": "高橋誠",
+    "phone": "06-6543-2100",
+    "email": "takahashi@knt.co.jp",
+    "postalCode": "530-0001",
+    "address": "大阪市北区梅田",
+    "menus": [
+      {
+        "name": "京弁当 竹コース",
+        "quantity": 35,
+        "note": ""
+      },
+      {
+        "name": "京弁当 松コース",
+        "quantity": 5,
+        "note": "ベジタリアン対応"
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      }
+    ],
+    "unitPrice": 5500,
+    "budget": 220000,
+    "requests": "バス到着が遅れる可能性あり。11:45開始でも可。"
+  },
+  {
+    "id": "2026011301",
+    "timestamp": "2026-01-13T11:00:00+09:00",
+    "isConfirmed": true,
+    "status": "完了",
+    "date": "2026-01-14",
+    "time": "12:00",
+    "room": "個室B",
+    "groupName": "山本商事 新年会",
+    "companyName": "",
+    "guestCount": 8,
+    "tourGuideCount": 0,
+    "contactName": "山本健一",
+    "phone": "075-987-6543",
+    "email": "yamamoto@yamamoto-shoji.co.jp",
+    "postalCode": "604-8001",
+    "address": "京都市中京区河原町三条",
+    "menus": [
+      {
+        "name": "京会席 葵コース",
+        "quantity": 8,
+        "note": ""
+      },
+      {
+        "name": "日本酒飲み放題",
+        "quantity": 8,
+        "note": "2時間"
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      }
+    ],
+    "unitPrice": 9500,
+    "budget": 100000,
+    "requests": ""
+  },
+  {
+    "id": "2026011202",
+    "timestamp": "2026-01-12T16:30:00+09:00",
+    "isConfirmed": false,
+    "status": "キャンセル",
+    "date": "2026-01-25",
+    "time": "19:00",
+    "room": "テラス席",
+    "groupName": "鈴木様",
+    "companyName": "",
+    "guestCount": 4,
+    "tourGuideCount": 0,
+    "contactName": "鈴木一郎",
+    "phone": "080-9876-5432",
+    "email": "suzuki@example.com",
+    "postalCode": "605-0862",
+    "address": "京都市東山区清水",
+    "menus": [
+      {
+        "name": "京会席 雅コース",
+        "quantity": 4,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      }
+    ],
+    "unitPrice": 8800,
+    "budget": 35200,
+    "requests": "キャンセル理由: 日程変更のため"
+  },
+  {
+    "id": "GEN20260205000",
+    "timestamp": "2026-01-15T14:55:08.012758",
+    "isConfirmed": false,
+    "status": "キャンセル",
+    "date": "2026-02-05",
+    "time": "18:30",
+    "room": "個室B",
+    "groupName": "山口様ご一行",
+    "companyName": "大阪トラベル",
+    "guestCount": 11,
+    "tourGuideCount": 1,
+    "contactName": "山口 花子",
+    "phone": "090-5889-5371",
+    "email": "guest0_500@example.com",
+    "postalCode": "600-7348",
+    "address": "京都市内...",
+    "menus": [
+      {
+        "name": "京弁当 松コース",
+        "quantity": 11,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      }
+    ],
+    "unitPrice": 11000,
+    "budget": 121000,
+    "requests": ""
+  },
+  {
+    "id": "GEN20260203001",
+    "timestamp": "2026-01-15T14:55:08.012786",
+    "isConfirmed": false,
+    "status": "キャンセル",
+    "date": "2026-02-03",
+    "time": "13:00",
+    "room": "テラス席",
+    "groupName": "小林様ご一行",
+    "companyName": "",
+    "guestCount": 56,
+    "tourGuideCount": 0,
+    "contactName": "小林 大輔",
+    "phone": "090-1169-2703",
+    "email": "guest1_289@example.com",
+    "postalCode": "600-9259",
+    "address": "京都市内...",
+    "menus": [
+      {
+        "name": "京会席 雅コース",
+        "quantity": 56,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      }
+    ],
+    "unitPrice": 8800,
+    "budget": 492800,
+    "requests": ""
+  },
+  {
+    "id": "GEN20260223002",
+    "timestamp": "2026-01-15T14:55:08.012802",
+    "isConfirmed": true,
+    "status": "予約",
+    "date": "2026-02-23",
+    "time": "16:00",
+    "room": "大広間",
+    "groupName": "株式会社ABC 様",
+    "companyName": "株式会社ABC",
+    "guestCount": 52,
+    "tourGuideCount": 2,
+    "contactName": "橋本 花子",
+    "phone": "090-2936-2110",
+    "email": "guest2_763@example.com",
+    "postalCode": "600-7786",
+    "address": "京都市内...",
+    "menus": [
+      {
+        "name": "京弁当 松コース",
+        "quantity": 52,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      }
+    ],
+    "unitPrice": 11000,
+    "budget": 572000,
+    "requests": ""
+  },
+  {
+    "id": "GEN20260211003",
+    "timestamp": "2026-01-15T14:55:08.012817",
+    "isConfirmed": false,
+    "status": "キャンセル",
+    "date": "2026-02-11",
+    "time": "14:30",
+    "room": "個室B",
+    "groupName": "小林様ご一行",
+    "companyName": "",
+    "guestCount": 34,
+    "tourGuideCount": 0,
+    "contactName": "小林 さくら",
+    "phone": "090-3539-2349",
+    "email": "guest3_308@example.com",
+    "postalCode": "600-8083",
+    "address": "京都市内...",
+    "menus": [
+      {
+        "name": "京会席 葵コース",
+        "quantity": 34,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      }
+    ],
+    "unitPrice": 5500,
+    "budget": 187000,
+    "requests": ""
+  },
+  {
+    "id": "GEN20260124004",
+    "timestamp": "2026-01-15T14:55:08.012831",
+    "isConfirmed": false,
+    "status": "キャンセル",
+    "date": "2026-01-24",
+    "time": "20:30",
+    "room": "カウンター",
+    "groupName": "木村様ご一行",
+    "companyName": "",
+    "guestCount": 48,
+    "tourGuideCount": 1,
+    "contactName": "木村 さくら",
+    "phone": "090-8966-4263",
+    "email": "guest4_733@example.com",
+    "postalCode": "600-4814",
+    "address": "京都市内...",
+    "menus": [
+      {
+        "name": "京弁当 竹コース",
+        "quantity": 48,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      }
+    ],
+    "unitPrice": 11000,
+    "budget": 528000,
+    "requests": ""
+  },
+  {
+    "id": "GEN20260130005",
+    "timestamp": "2026-01-15T14:55:08.012845",
+    "isConfirmed": true,
+    "status": "予約",
+    "date": "2026-01-30",
+    "time": "13:00",
+    "room": "個室A",
+    "groupName": "斎藤様ご一行",
+    "companyName": "",
+    "guestCount": 29,
+    "tourGuideCount": 1,
+    "contactName": "斎藤 一郎",
+    "phone": "090-4438-5796",
+    "email": "guest5_668@example.com",
+    "postalCode": "600-3664",
+    "address": "京都市内...",
+    "menus": [
+      {
+        "name": "京会席 葵コース",
+        "quantity": 29,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      }
+    ],
+    "unitPrice": 15000,
+    "budget": 435000,
+    "requests": "アレルギー対応希望"
+  },
+  {
+    "id": "GEN20260222006",
+    "timestamp": "2026-01-15T14:55:08.012858",
+    "isConfirmed": true,
+    "status": "完了",
+    "date": "2026-02-22",
+    "time": "12:00",
+    "room": "個室A",
+    "groupName": "森様ご一行",
+    "companyName": "",
+    "guestCount": 23,
+    "tourGuideCount": 1,
+    "contactName": "森 さくら",
+    "phone": "090-8712-4369",
+    "email": "guest6_916@example.com",
+    "postalCode": "600-4439",
+    "address": "京都市内...",
+    "menus": [
+      {
+        "name": "京弁当 竹コース",
+        "quantity": 23,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      }
+    ],
+    "unitPrice": 11000,
+    "budget": 253000,
+    "requests": ""
+  },
+  {
+    "id": "GEN20260226007",
+    "timestamp": "2026-01-15T14:55:08.012872",
+    "isConfirmed": true,
+    "status": "予約",
+    "date": "2026-02-26",
+    "time": "20:30",
+    "room": "テラス席",
+    "groupName": "京都観光バス 様",
+    "companyName": "京都観光バス",
+    "guestCount": 56,
+    "tourGuideCount": 0,
+    "contactName": "山崎 太郎",
+    "phone": "090-8906-8377",
+    "email": "guest7_925@example.com",
+    "postalCode": "600-4345",
+    "address": "京都市内...",
+    "menus": [
+      {
+        "name": "京弁当 竹コース",
+        "quantity": 56,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      }
+    ],
+    "unitPrice": 11000,
+    "budget": 616000,
+    "requests": ""
+  },
+  {
+    "id": "GEN20260115008",
+    "timestamp": "2026-01-15T14:55:08.012886",
+    "isConfirmed": false,
+    "status": "キャンセル",
+    "date": "2026-01-15",
+    "time": "20:30",
+    "room": "個室B",
+    "groupName": "山口様ご一行",
+    "companyName": "",
+    "guestCount": 45,
+    "tourGuideCount": 0,
+    "contactName": "山口 健太",
+    "phone": "090-6471-4799",
+    "email": "guest8_583@example.com",
+    "postalCode": "600-3719",
+    "address": "京都市内...",
+    "menus": [
+      {
+        "name": "京弁当 松コース",
+        "quantity": 45,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      }
+    ],
+    "unitPrice": 11000,
+    "budget": 495000,
+    "requests": ""
+  },
+  {
+    "id": "GEN20260220009",
+    "timestamp": "2026-01-15T14:55:08.012902",
+    "isConfirmed": true,
+    "status": "完了",
+    "date": "2026-02-20",
+    "time": "13:30",
+    "room": "個室B",
+    "groupName": "木村様ご一行",
+    "companyName": "",
+    "guestCount": 33,
+    "tourGuideCount": 2,
+    "contactName": "木村 健太",
+    "phone": "090-2298-3729",
+    "email": "guest9_572@example.com",
+    "postalCode": "600-4840",
+    "address": "京都市内...",
+    "menus": [
+      {
+        "name": "京会席 葵コース",
+        "quantity": 33,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      }
+    ],
+    "unitPrice": 5500,
+    "budget": 181500,
+    "requests": ""
+  },
+  {
+    "id": "GEN20260208010",
+    "timestamp": "2026-01-15T14:55:08.012917",
+    "isConfirmed": true,
+    "status": "予約",
+    "date": "2026-02-08",
+    "time": "19:00",
+    "room": "個室A",
+    "groupName": "加藤様ご一行",
+    "companyName": "",
+    "guestCount": 33,
+    "tourGuideCount": 2,
+    "contactName": "加藤 健太",
+    "phone": "090-8812-1870",
+    "email": "guest10_212@example.com",
+    "postalCode": "600-3604",
+    "address": "京都市内...",
+    "menus": [
+      {
+        "name": "京弁当 竹コース",
+        "quantity": 33,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      }
+    ],
+    "unitPrice": 8800,
+    "budget": 290400,
+    "requests": ""
+  },
+  {
+    "id": "GEN20260224011",
+    "timestamp": "2026-01-15T14:55:08.012931",
+    "isConfirmed": true,
+    "status": "完了",
+    "date": "2026-02-24",
+    "time": "13:00",
+    "room": "個室A",
+    "groupName": "東京商事 様",
+    "companyName": "東京商事",
+    "guestCount": 47,
+    "tourGuideCount": 2,
+    "contactName": "清水 直人",
+    "phone": "090-2693-2377",
+    "email": "guest11_661@example.com",
+    "postalCode": "600-2124",
+    "address": "京都市内...",
+    "menus": [
+      {
+        "name": "京会席 雅コース",
+        "quantity": 47,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      }
+    ],
+    "unitPrice": 11000,
+    "budget": 517000,
+    "requests": ""
+  },
+  {
+    "id": "GEN20260224012",
+    "timestamp": "2026-01-15T14:55:08.012945",
+    "isConfirmed": true,
+    "status": "予約",
+    "date": "2026-02-24",
+    "time": "12:00",
+    "room": "個室A",
+    "groupName": "伊藤様ご一行",
+    "companyName": "京都観光バス",
+    "guestCount": 46,
+    "tourGuideCount": 0,
+    "contactName": "伊藤 花子",
+    "phone": "090-1873-9480",
+    "email": "guest12_291@example.com",
+    "postalCode": "600-6913",
+    "address": "京都市内...",
+    "menus": [
+      {
+        "name": "京会席 葵コース",
+        "quantity": 46,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      }
+    ],
+    "unitPrice": 11000,
+    "budget": 506000,
+    "requests": ""
+  },
+  {
+    "id": "GEN20260115013",
+    "timestamp": "2026-01-15T14:55:08.012959",
+    "isConfirmed": true,
+    "status": "予約",
+    "date": "2026-01-15",
+    "time": "12:00",
+    "room": "テラス席",
+    "groupName": "阿部様ご一行",
+    "companyName": "京都観光バス",
+    "guestCount": 28,
+    "tourGuideCount": 1,
+    "contactName": "阿部 太郎",
+    "phone": "090-8694-7176",
+    "email": "guest13_731@example.com",
+    "postalCode": "600-5998",
+    "address": "京都市内...",
+    "menus": [
+      {
+        "name": "京弁当 竹コース",
+        "quantity": 28,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      }
+    ],
+    "unitPrice": 8800,
+    "budget": 246400,
+    "requests": ""
+  },
+  {
+    "id": "GEN20260205014",
+    "timestamp": "2026-01-15T14:55:08.012973",
+    "isConfirmed": false,
+    "status": "新規お問い合わせ",
+    "date": "2026-02-05",
+    "time": "14:00",
+    "room": "個室A",
+    "groupName": "山崎様ご一行",
+    "companyName": "株式会社ABC",
+    "guestCount": 34,
+    "tourGuideCount": 1,
+    "contactName": "山崎 大輔",
+    "phone": "090-7659-5555",
+    "email": "guest14_371@example.com",
+    "postalCode": "600-9246",
+    "address": "京都市内...",
+    "menus": [
+      {
+        "name": "京会席 雅コース",
+        "quantity": 34,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      }
+    ],
+    "unitPrice": 15000,
+    "budget": 510000,
+    "requests": ""
+  },
+  {
+    "id": "GEN20260205015",
+    "timestamp": "2026-01-15T14:55:08.012987",
+    "isConfirmed": true,
+    "status": "予約",
+    "date": "2026-02-05",
+    "time": "12:00",
+    "room": "大広間",
+    "groupName": "東京商事 様",
+    "companyName": "東京商事",
+    "guestCount": 45,
+    "tourGuideCount": 1,
+    "contactName": "橋本 次郎",
+    "phone": "090-7708-4928",
+    "email": "guest15_371@example.com",
+    "postalCode": "600-6963",
+    "address": "京都市内...",
+    "menus": [
+      {
+        "name": "京会席 葵コース",
+        "quantity": 45,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      }
+    ],
+    "unitPrice": 8800,
+    "budget": 396000,
+    "requests": "アレルギー対応希望"
+  },
+  {
+    "id": "GEN20260226016",
+    "timestamp": "2026-01-15T14:55:08.013002",
+    "isConfirmed": true,
+    "status": "完了",
+    "date": "2026-02-26",
+    "time": "12:30",
+    "room": "テラス席",
+    "groupName": "阿部家 お祝い",
+    "companyName": "",
+    "guestCount": 58,
+    "tourGuideCount": 2,
+    "contactName": "阿部 美咲",
+    "phone": "090-8510-7127",
+    "email": "guest16_669@example.com",
+    "postalCode": "600-5266",
+    "address": "京都市内...",
+    "menus": [
+      {
+        "name": "京会席 葵コース",
+        "quantity": 58,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      }
+    ],
+    "unitPrice": 15000,
+    "budget": 870000,
+    "requests": ""
+  },
+  {
+    "id": "GEN20260218017",
+    "timestamp": "2026-01-15T14:55:08.013018",
+    "isConfirmed": true,
+    "status": "予約",
+    "date": "2026-02-18",
+    "time": "17:30",
+    "room": "個室A",
+    "groupName": "伊藤家 お祝い",
+    "companyName": "",
+    "guestCount": 49,
+    "tourGuideCount": 2,
+    "contactName": "伊藤 太郎",
+    "phone": "090-8386-1470",
+    "email": "guest17_531@example.com",
+    "postalCode": "600-8676",
+    "address": "京都市内...",
+    "menus": [
+      {
+        "name": "京弁当 松コース",
+        "quantity": 49,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      }
+    ],
+    "unitPrice": 11000,
+    "budget": 539000,
+    "requests": "アレルギー対応希望"
+  },
+  {
+    "id": "GEN20260124018",
+    "timestamp": "2026-01-15T14:55:08.013032",
+    "isConfirmed": true,
+    "status": "予約",
+    "date": "2026-01-24",
+    "time": "19:30",
+    "room": "個室B",
+    "groupName": "山崎家 お祝い",
+    "companyName": "",
+    "guestCount": 29,
+    "tourGuideCount": 0,
+    "contactName": "山崎 直人",
+    "phone": "090-5711-6093",
+    "email": "guest18_111@example.com",
+    "postalCode": "600-1933",
+    "address": "京都市内...",
+    "menus": [
+      {
+        "name": "京弁当 松コース",
+        "quantity": 29,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      }
+    ],
+    "unitPrice": 8800,
+    "budget": 255200,
+    "requests": ""
+  },
+  {
+    "id": "GEN20260121019",
+    "timestamp": "2026-01-15T14:55:08.013046",
+    "isConfirmed": true,
+    "status": "予約",
+    "date": "2026-01-21",
+    "time": "11:30",
+    "room": "個室A",
+    "groupName": "山口家 お祝い",
+    "companyName": "大阪トラベル",
+    "guestCount": 54,
+    "tourGuideCount": 0,
+    "contactName": "山口 由美",
+    "phone": "090-1362-7535",
+    "email": "guest19_892@example.com",
+    "postalCode": "600-9397",
+    "address": "京都市内...",
+    "menus": [
+      {
+        "name": "京会席 雅コース",
+        "quantity": 54,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      }
+    ],
+    "unitPrice": 15000,
+    "budget": 810000,
+    "requests": ""
+  },
+  {
+    "id": "GEN20260211020",
+    "timestamp": "2026-01-15T14:55:08.013060",
+    "isConfirmed": true,
+    "status": "予約",
+    "date": "2026-02-11",
+    "time": "12:30",
+    "room": "個室B",
+    "groupName": "XYZ商事 様",
+    "companyName": "XYZ商事",
+    "guestCount": 31,
+    "tourGuideCount": 2,
+    "contactName": "斎藤 由美",
+    "phone": "090-7314-6548",
+    "email": "guest20_973@example.com",
+    "postalCode": "600-6488",
+    "address": "京都市内...",
+    "menus": [
+      {
+        "name": "京会席 雅コース",
+        "quantity": 31,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      }
+    ],
+    "unitPrice": 11000,
+    "budget": 341000,
+    "requests": ""
+  },
+  {
+    "id": "GEN20260221021",
+    "timestamp": "2026-01-15T14:55:08.013074",
+    "isConfirmed": false,
+    "status": "新規お問い合わせ",
+    "date": "2026-02-21",
+    "time": "15:30",
+    "room": "カウンター",
+    "groupName": "木村様ご一行",
+    "companyName": "",
+    "guestCount": 42,
+    "tourGuideCount": 1,
+    "contactName": "木村 健太",
+    "phone": "090-8420-6588",
+    "email": "guest21_454@example.com",
+    "postalCode": "600-4221",
+    "address": "京都市内...",
+    "menus": [
+      {
+        "name": "京会席 葵コース",
+        "quantity": 42,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      }
+    ],
+    "unitPrice": 15000,
+    "budget": 630000,
+    "requests": ""
+  },
+  {
+    "id": "GEN20260118022",
+    "timestamp": "2026-01-15T14:55:08.013087",
+    "isConfirmed": false,
+    "status": "キャンセル",
+    "date": "2026-01-18",
+    "time": "16:00",
+    "room": "個室B",
+    "groupName": "吉田家 お祝い",
+    "companyName": "大阪トラベル",
+    "guestCount": 18,
+    "tourGuideCount": 0,
+    "contactName": "吉田 さくら",
+    "phone": "090-6495-2288",
+    "email": "guest22_347@example.com",
+    "postalCode": "600-2245",
+    "address": "京都市内...",
+    "menus": [
+      {
+        "name": "京弁当 松コース",
+        "quantity": 18,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      }
+    ],
+    "unitPrice": 8800,
+    "budget": 158400,
+    "requests": ""
+  },
+  {
+    "id": "GEN20260207023",
+    "timestamp": "2026-01-15T14:55:08.013101",
+    "isConfirmed": false,
+    "status": "キャンセル",
+    "date": "2026-02-07",
+    "time": "19:00",
+    "room": "テラス席",
+    "groupName": "斎藤様ご一行",
+    "companyName": "",
+    "guestCount": 3,
+    "tourGuideCount": 0,
+    "contactName": "斎藤 花子",
+    "phone": "090-7084-3405",
+    "email": "guest23_283@example.com",
+    "postalCode": "600-3365",
+    "address": "京都市内...",
+    "menus": [
+      {
+        "name": "京会席 葵コース",
+        "quantity": 3,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      }
+    ],
+    "unitPrice": 11000,
+    "budget": 33000,
+    "requests": "アレルギー対応希望"
+  },
+  {
+    "id": "GEN20260212024",
+    "timestamp": "2026-01-15T14:55:08.013115",
+    "isConfirmed": true,
+    "status": "予約",
+    "date": "2026-02-12",
+    "time": "18:00",
+    "room": "個室A",
+    "groupName": "小林様ご一行",
+    "companyName": "東京商事",
+    "guestCount": 6,
+    "tourGuideCount": 0,
+    "contactName": "小林 さくら",
+    "phone": "090-6800-8306",
+    "email": "guest24_647@example.com",
+    "postalCode": "600-1191",
+    "address": "京都市内...",
+    "menus": [
+      {
+        "name": "京会席 雅コース",
+        "quantity": 6,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      }
+    ],
+    "unitPrice": 11000,
+    "budget": 66000,
+    "requests": ""
+  },
+  {
+    "id": "GEN20260219025",
+    "timestamp": "2026-01-15T14:55:08.013129",
+    "isConfirmed": true,
+    "status": "予約",
+    "date": "2026-02-19",
+    "time": "18:30",
+    "room": "大広間",
+    "groupName": "井上家 お祝い",
+    "companyName": "株式会社ABC",
+    "guestCount": 58,
+    "tourGuideCount": 2,
+    "contactName": "井上 太郎",
+    "phone": "090-5354-1710",
+    "email": "guest25_242@example.com",
+    "postalCode": "600-7532",
+    "address": "京都市内...",
+    "menus": [
+      {
+        "name": "京会席 雅コース",
+        "quantity": 58,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      }
+    ],
+    "unitPrice": 15000,
+    "budget": 870000,
+    "requests": ""
+  },
+  {
+    "id": "GEN20260125026",
+    "timestamp": "2026-01-15T14:55:08.013143",
+    "isConfirmed": true,
+    "status": "完了",
+    "date": "2026-01-25",
+    "time": "16:30",
+    "room": "個室A",
+    "groupName": "井上家 お祝い",
+    "companyName": "",
+    "guestCount": 25,
+    "tourGuideCount": 1,
+    "contactName": "井上 美咲",
+    "phone": "090-2749-4127",
+    "email": "guest26_896@example.com",
+    "postalCode": "600-6028",
+    "address": "京都市内...",
+    "menus": [
+      {
+        "name": "京会席 雅コース",
+        "quantity": 25,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      }
+    ],
+    "unitPrice": 11000,
+    "budget": 275000,
+    "requests": ""
+  },
+  {
+    "id": "GEN20260125027",
+    "timestamp": "2026-01-15T14:55:08.013157",
+    "isConfirmed": false,
+    "status": "キャンセル",
+    "date": "2026-01-25",
+    "time": "13:00",
+    "room": "大広間",
+    "groupName": "井上様ご一行",
+    "companyName": "",
+    "guestCount": 44,
+    "tourGuideCount": 1,
+    "contactName": "井上 直人",
+    "phone": "090-7338-7959",
+    "email": "guest27_179@example.com",
+    "postalCode": "600-6282",
+    "address": "京都市内...",
+    "menus": [
+      {
+        "name": "京会席 葵コース",
+        "quantity": 44,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      }
+    ],
+    "unitPrice": 8800,
+    "budget": 387200,
+    "requests": "アレルギー対応希望"
+  },
+  {
+    "id": "GEN20260130028",
+    "timestamp": "2026-01-15T14:55:08.013172",
+    "isConfirmed": true,
+    "status": "予約",
+    "date": "2026-01-30",
+    "time": "12:00",
+    "room": "個室A",
+    "groupName": "加藤家 お祝い",
+    "companyName": "東京商事",
+    "guestCount": 17,
+    "tourGuideCount": 1,
+    "contactName": "加藤 由美",
+    "phone": "090-5141-3036",
+    "email": "guest28_186@example.com",
+    "postalCode": "600-9569",
+    "address": "京都市内...",
+    "menus": [
+      {
+        "name": "京会席 葵コース",
+        "quantity": 17,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      }
+    ],
+    "unitPrice": 11000,
+    "budget": 187000,
+    "requests": ""
+  },
+  {
+    "id": "GEN20260208029",
+    "timestamp": "2026-01-15T14:55:08.013186",
+    "isConfirmed": true,
+    "status": "予約",
+    "date": "2026-02-08",
+    "time": "20:00",
+    "room": "個室B",
+    "groupName": "東京商事 様",
+    "companyName": "東京商事",
+    "guestCount": 29,
+    "tourGuideCount": 0,
+    "contactName": "吉田 太郎",
+    "phone": "090-6142-9665",
+    "email": "guest29_223@example.com",
+    "postalCode": "600-2723",
+    "address": "京都市内...",
+    "menus": [
+      {
+        "name": "京弁当 竹コース",
+        "quantity": 29,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      },
+      {
+        "name": "",
+        "quantity": 0,
+        "note": ""
+      }
+    ],
+    "unitPrice": 5500,
+    "budget": 159500,
+    "requests": "アレルギー対応希望"
+  }
+]
